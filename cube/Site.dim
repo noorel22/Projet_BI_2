@@ -1,0 +1,340 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c7378453-e56c-44bd-965f-bf8df9634b95" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Site</ID>
+  <Name>Site</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1578" scrolltop="-4159" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8242" y="10107" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Site" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3196" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00007c0c00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Site" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1578</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4159</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="156">
+            <Shape Id="Id Site" Expanded="true">
+              <Attributes>
+                <Attribute Id="Id Site" />
+                <Attribute Id="Adresse" />
+                <Attribute Id="Nom Site" />
+                <Attribute Id="Type Site" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Code Commune" Expanded="true">
+              <Attributes>
+                <Attribute Id="Code Commune" />
+                <Attribute Id="Commune" />
+              </Attributes>
+              <Position x="220" y="20" />
+            </Shape>
+            <Shape Id="Code Wilaya" Expanded="true">
+              <Attributes>
+                <Attribute Id="Code Wilaya" />
+                <Attribute Id="Wilaya" />
+              </Attributes>
+              <Position x="420" y="20" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="742d0e76-5bbf-47bf-b132-8b43c7ead362">
+    <DataSourceViewID>Vue_Incidents</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="4915c913-967a-4f1d-aa6e-15aa89be4d1b">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="73f13cfb-27ab-47db-ba5c-d41daaaff628">
+      <ID>Id Site</ID>
+      <Name>Id Site</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="03df973e-972b-401a-976a-b4edd67fb65e">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7b3ed573-7249-4f8c-bb9d-ae6b0f82fbf6">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>id_site</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="c31133fd-8d6e-4491-8edb-3afbd419835a">
+        <DataType>WChar</DataType>
+        <DataSize>100</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="c5548ec1-dcfa-4a0e-8456-f80aa8e9cecc">
+          <TableID>dbo_Dim_Site</TableID>
+          <ColumnID>nom_site</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="24174810-6abc-4cc5-bf3c-9837eddc2ff0">
+          <AttributeID>Type Site</AttributeID>
+          <Name>Type Site</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="df365ed6-caef-40ad-8b79-bf6eb394749c">
+          <AttributeID>Adresse</AttributeID>
+          <Name>Adresse</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9e5de83a-dd8b-42ad-aae5-d8863940a96d">
+          <AttributeID>Code Commune</AttributeID>
+          <Name>Code Commune</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1163d737-27da-4d5f-826d-f2a5122523fb">
+          <AttributeID>Nom Site</AttributeID>
+          <Name>Nom Site</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyOrdered>false</AttributeHierarchyOrdered>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="72c928bd-a6f9-4f51-8def-172b3b906d91">
+      <ID>Nom Site</ID>
+      <Name>Nom Site</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="732f7e8f-6df3-4aef-9ef1-1add42e3c828">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="12ea7be9-99a9-4895-aa31-97f845955cd5">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>nom_site</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ebe9a2c6-6171-481c-92c2-acfe06b678bf">
+      <ID>Type Site</ID>
+      <Name>Type Site</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6175725f-c3d1-4a71-983c-e2feace70708">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ac9b7563-1c74-47d9-9c6c-7b8eba88af64">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>type_site</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="215d2352-b0d3-4b6c-853c-e289063ae410">
+      <ID>Adresse</ID>
+      <Name>Adresse</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f343f0f7-b7c0-4a17-a095-b2903ba9d2f1">
+          <DataType>WChar</DataType>
+          <DataSize>200</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a890faeb-3154-430e-bcc7-8141f34b8da3">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>adresse</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="044d3a6d-0af0-4fbf-9d68-a0728a7826b2">
+        <DataType>WChar</DataType>
+        <DataSize>200</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="cd36798e-3e9d-49a4-9405-e6aeaf87ccc6">
+          <TableID>dbo_Dim_Site</TableID>
+          <ColumnID>adresse</ColumnID>
+        </Source>
+      </NameColumn>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3ef5d0c6-f88a-47ad-8462-161833d1c035">
+      <ID>Code Commune</ID>
+      <Name>Code Commune</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="832ca170-eef4-4897-b0db-8667b436b1dd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7e521af9-3e2d-4ec2-95ad-30bb11acb052">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>code_commune</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="355fa336-4de0-48bf-8665-bcc53def2606">
+        <DataType>WChar</DataType>
+        <DataSize>50</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="9d3ed02a-2052-4469-864d-7b906aceeec4">
+          <TableID>dbo_Dim_Site</TableID>
+          <ColumnID>commune</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="98663ef5-5519-4606-aba7-fbacf7fbea6c">
+          <AttributeID>Commune</AttributeID>
+          <Name>Commune</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="619746e0-6820-4383-8633-4a1144d0f500">
+          <AttributeID>Code Wilaya</AttributeID>
+          <Name>Code Wilaya</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5b1d824c-7398-4171-8295-157a208e599e">
+      <ID>Commune</ID>
+      <Name>Commune</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="de343928-13d2-4ad1-8b67-2adc0ce4b79d">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f2f8aaa4-2fdb-45e4-8ea3-f9ebc3c75b41">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>commune</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5c27bac6-9e1f-41f9-8b6e-6de086762e94">
+      <ID>Code Wilaya</ID>
+      <Name>Code Wilaya</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2ddc4e65-2e09-43e9-9760-2f97f6c18d8c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f6b4818c-7479-4a0c-b705-bcba202f08ba">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>code_wilaya</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="1db7c56e-9172-4c89-af11-01606bf302d5">
+        <DataType>WChar</DataType>
+        <DataSize>50</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="959427e0-8fa6-48ee-85be-70af9e2ebfb6">
+          <TableID>dbo_Dim_Site</TableID>
+          <ColumnID>wilaya</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="89ebcb51-8159-473a-a4d5-e1b14d84e552">
+          <AttributeID>Wilaya</AttributeID>
+          <Name>Wilaya</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a45649c7-9092-415b-a33e-9f11f6b46d7a">
+      <ID>Wilaya</ID>
+      <Name>Wilaya</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a2ffa6aa-8121-4587-a204-57e05bb306a5">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4f732574-e547-481e-b832-46bb1f519596">
+            <TableID>dbo_Dim_Site</TableID>
+            <ColumnID>wilaya</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="3fe65d7d-fc5d-4543-82f4-725047ffc3ae">
+      <ID>Hiérarchie</ID>
+      <Name>Localisation</Name>
+      <Levels>
+        <Level dwd:design-time-name="9527d98f-06e4-41ed-8885-26af5702666f">
+          <ID>Code Wilaya</ID>
+          <Name>Code Wilaya</Name>
+          <SourceAttributeID>Code Wilaya</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="63578904-3929-4eca-9cd8-f73b5ecdb319">
+          <ID>Code Commune</ID>
+          <Name>Code Commune</Name>
+          <SourceAttributeID>Code Commune</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="5f9a6bcb-ccad-4aff-ad46-b6af616f3824">
+          <ID>Id Site</ID>
+          <Name>Id Site</Name>
+          <SourceAttributeID>Id Site</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
