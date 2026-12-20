@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Incidents_DW"
+  DTS:DTSID="{009C3490-FF7A-4EDB-B0BC-DFA481C97EE7}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=Incidents_DW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Application Name=SSIS-{009C3490-FF7A-4EDB-B0BC-DFA481C97EE7}localhost;Use Encryption for Data=Optional;Trust Server Certificate=True;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
