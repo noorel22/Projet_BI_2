@@ -1942,23 +1942,25 @@ The CALCULATE command controls the aggregation of leaf cells in the cube.
 If the CALCULATE command is deleted or modified, the data within the cube is affected.
 You should edit this command only if you manually specify how the cube is aggregated.
 */
-CALCULATE;     
+CALCULATE;       
 CREATE MEMBER CURRENTCUBE.[Measures].[Objectif clôture]
  AS 0.8571, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ;   
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';     
   
 CREATE MEMBER CURRENTCUBE.[Measures].[Taux clôture %]
  AS CASE WHEN [Measures].[Nombre incidents] = 0 THEN NULL
 ELSE Round(
-  Sum(Exists([Date Detection].[Mois].[Mois].Members, [Date Detection].[Mois].CurrentMember),
-      ([Measures].[Nombre incidents],
-       [Date Detection].[Mois].CurrentMember,
-       LinkMember([Date Detection].[Mois].CurrentMember, [Date Cloture].[Mois])))
+  CoalesceEmpty(
+    Sum(Exists([Date Detection].[Mois].[Mois].Members, [Date Detection].[Mois].CurrentMember),
+        ([Measures].[Nombre incidents],
+         [Date Detection].[Mois].CurrentMember,
+         LinkMember([Date Detection].[Mois].CurrentMember, [Date Cloture].[Mois]))),
+    0)
   / [Measures].[Nombre incidents], 4)
 END, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';  
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';    
             
 CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
  AS IIF(
@@ -1967,20 +1969,27 @@ CREATE MEMBER CURRENTCUBE.[Measures].[Satisfaction moyenne]
     [Measures].[Note de satisfaction] / [Measures].[Nombre_Notes]
 ), 
 FORMAT_STRING = "#,##0.00", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';     
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';  
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Incidents non clôturés]
+ AS CoalesceEmpty([Measures].[Nombre Incidents], 0)
+  - CoalesceEmpty([Measures].[Nombre Incidents Clôturés], 0), 
+FORMAT_STRING = "#,0", 
+FORE_COLOR = IIF([Measures].[Incidents non clôturés] = 0, 32768, 255), 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'  ;     
         
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai moyen de résolution (min)]
  AS IIF([Measures].[Nombre incidents clôturés] = 0, NULL,
         [Measures].[Délai de résolution min] / [Measures].[Nombre incidents clôturés]), 
 FORMAT_STRING = "#,##0.0", 
-VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';   
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'KPIs' ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';     
  
 CREATE MEMBER CURRENTCUBE.[Measures].[Nombre incidents clôturés]
  AS Sum(Except([Date Cloture].[Mois].[Mois].Members,
                [Date Cloture].[Mois].UnknownMember),
         [Measures].[Nombre incidents]),
 FORMAT_STRING = "0",
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';   
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';     
           
 CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
  AS IIF(
@@ -1989,18 +1998,24 @@ CREATE MEMBER CURRENTCUBE.[Measures].[Délai de rappel moyen]
     [Measures].[Délai de rappel min] / [Measures].[Nombre_Delais]
 ), 
 FORMAT_STRING = "#,##0.00", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';       
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Satisfaction';         
 CREATE MEMBER CURRENTCUBE.[Measures].[Taux gravité élevée]
- AS CASE WHEN ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember) &gt; 0
-THEN CoalesceEmpty(([Measures].[Nombre incidents], [Gravite].[Id Gravite].&amp;[1]), 0)
-     / ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember)
-ELSE NULL END, 
-FORMAT_STRING = "Percent", 
-VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents';      
+ AS CASE
+ WHEN Intersect(
+        Existing [Gravite].[Id Gravite].[Id Gravite].Members,
+        {[Gravite].[Id Gravite].&amp;[1]}).Count = 0
+   THEN NULL
+ WHEN ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember) &gt; 0
+   THEN CoalesceEmpty(([Measures].[Nombre incidents], [Gravite].[Id Gravite].&amp;[1]), 0)
+        / ([Measures].[Nombre incidents], [Gravite].[Id Gravite].DefaultMember)
+ ELSE NULL END,
+FORMAT_STRING = "Percent",
+VISIBLE = 1,  ASSOCIATED_MEASURE_GROUP = 'Incidents';  
+
 CREATE MEMBER CURRENTCUBE.[Measures].[Objectif gravité élevée]
  AS 2/9, 
 FORMAT_STRING = "Percent", 
-VISIBLE = 0 ,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; </Text>
+VISIBLE = 1,  ASSOCIATED_MEASURE_GROUP = 'Incidents'; </Text>
             </Command>
           </Commands>
         </MdxScript>
