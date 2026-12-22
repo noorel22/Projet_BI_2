@@ -1,0 +1,13 @@
+# Projet BI 2 — Gestion des incidents et qualité de résolution
+
+## Structure du dépôt
+
+Ce dépôt contient les différents éléments du projet BI, qui sont organisés en trois dossiers  :
+
+
+## Description des dossiers
+- **etl/** : contient les packages SSIS assurant l'extraction, la transformation et le chargement des données entre l'OLTP, l'ODS et le Data Warehouse.
+- **cube/** : contient les fichiers nécessaires à la création et à l'exploitation du cube décisionnel SSAS.
+- **scripts/** : regroupe les scripts SQL utilisés pour créer et alimenter les bases de données OLTP, ODS et Data Warehouse.
+
+Le fichier `README.md` explique notre projet.

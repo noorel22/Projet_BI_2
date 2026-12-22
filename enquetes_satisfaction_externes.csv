@@ -1,0 +1,101 @@
+﻿Ref_Enquete;Ref_Ticket;Date_Enquete;Canal;Note_Satisfaction;Delai_Rappel_Min;Commentaire;Statut_Enquete
+ENQ-001;TCK-001;11/01/2026;Email;1;32;Réponse rapide;Validée
+ENQ-002;TCK-002;16/01/2026;Téléphone;1;168;Satisfait;Validée
+ENQ-003;TCK-003;21/01/2026;Web;3;235;À améliorer;Validée
+ENQ-004;TCK-004;26/01/2026;Téléphone;1;38;Réponse rapide;Validée
+ENQ-005;TCK-005;31/01/2026;Web;2;53;Satisfait;Validée
+ENQ-006;TCK-006;05/02/2026;Email;2;96;À améliorer;Validée
+ENQ-007;TCK-007;10/02/2026;Téléphone;2;192;À améliorer;Validée
+ENQ-008;TCK-008;15/02/2026;Email;1;29;À améliorer;Validée
+ENQ-009;UNKNOWN-999;20/02/2026;Email;4;213;À améliorer;Validée
+ENQ-010;TCK-010;25/02/2026;Téléphone;2;28;Satisfait;Validée
+ENQ-011;TCK-011;02/03/2026;Email;4;149;Satisfait;Validée
+ENQ-012;TCK-012;07/03/2026;Email;1;50;Satisfait;Validée
+ENQ-013;TCK-013;12/03/2026;Téléphone;5;82;Réponse rapide;Validée
+ENQ-014;TCK-014;17/03/2026;Email;4;121;Réponse rapide;Validée
+ENQ-015;TCK-015;22/03/2026;Web;2;91;Réponse rapide;Validée
+ENQ-016;TCK-016;27/03/2026;Téléphone;1;125;À améliorer;Validée
+ENQ-017;TCK-017;01/04/2026;Email;5;24;À améliorer;Validée
+ENQ-018;TCK-018;06/04/2026;Téléphone;2;102;À améliorer;Validée
+ENQ-019;TCK-019;11/04/2026;Web;1;130;Satisfait;Validée
+ENQ-020;TCK-020;16/04/2026;Téléphone;5;15;Satisfait;Validée
+ENQ-021;TCK-021;21/04/2026;Téléphone;1;105;Satisfait;Validée
+ENQ-022;TCK-022;03/04/2026;Email;1;63;Réponse rapide;Validée
+ENQ-023;TCK-023;01/05/2026;Email;4;62;Satisfait;Validée
+ENQ-024;TCK-024;06/05/2026;Téléphone;4;139;Satisfait;Validée
+ENQ-025;TCK-025;11/05/2026;Email;3;239;À améliorer;Validée
+ENQ-026;TCK-026;16/05/2026;Web;3;83;À améliorer;Validée
+ENQ-027;TCK-027;21/05/2026;Téléphone;4;123;Réponse rapide;Validée
+ENQ-028;TCK-028;26/05/2026;Téléphone;5;236;;Validée
+ENQ-029;TCK-029;31/05/2026;Web;3;231;À améliorer;Validée
+ENQ-030;TCK-030;05/06/2026;Web;3;183;Satisfait;Validée
+ENQ-031;TCK-031;10/06/2026;Web;1;145;Satisfait;Validée
+ENQ-032;TCK-032;15/06/2026;Web;5;105;Réponse rapide;Validée
+ENQ-033;TCK-033;20/06/2026;Email;3;71;Satisfait;Validée
+ENQ-034;TCK-034;06/01/2026;Téléphone;1;174;Satisfait;Validée
+ENQ-035;TCK-035;11/01/2026;Web;4;111;-12;Validée
+ENQ-036;TCK-036;16/01/2026;Email;5;132;À améliorer;Validée
+ENQ-037;TCK-037;21/01/2026;Web;4;114;À améliorer;Validée
+ENQ-038;TCK-038;26/01/2026;Téléphone;2;158;Réponse rapide;Validée
+ENQ-039;TCK-039;31/01/2026;Email;5;120;À améliorer;Validée
+ENQ-040;TCK-040;05/02/2026;Email;3;117;Réponse rapide;Validée
+ENQ-041;TCK-041;10/02/2026;Web;5;177;À améliorer;Validée
+ENQ-042;TCK-042;15/02/2026;Téléphone;3;33;À améliorer;Validée
+ENQ-042;TCK-042;15/02/2026;Téléphone;3;33;À améliorer;Validée
+ENQ-044;TCK-044;25/02/2026;Téléphone;1;195;À améliorer;Validée
+ENQ-045;TCK-045;02/03/2026;Email;5;139;Satisfait;Validée
+ENQ-046;TCK-046;07/03/2026;Téléphone;1;22;À améliorer;Validée
+ENQ-047;TCK-047;12/03/2026;Téléphone;1;104;À améliorer;Validée
+ENQ-048;TCK-048;17/03/2026;Web;4;207;À améliorer;Validée
+ENQ-049;TCK-049;22/03/2026;Web;3;44;À améliorer;Validée
+ENQ-050;TCK-050;27/03/2026;Web;4;132;À améliorer;Validée
+ENQ-051;TCK-051;01/04/2026;Web;3;22;Satisfait;Validée
+ENQ-052;TCK-052;06/04/2026;Web;5;218;Réponse rapide;Validée
+ENQ-052;TCK-053;11/04/2026;Web;3;117;Satisfait;Validée
+ENQ-054;TCK-054;16/04/2026;Web;2;55;Satisfait;Validée
+ENQ-055;TCK-055;21/04/2026;Web;2;198;À améliorer;Validée
+ENQ-056;TCK-056;26/04/2026;Email;5;83;À améliorer;Validée
+ENQ-057;TCK-057;01/05/2026;Email;3;103;Satisfait;Validée
+ENQ-058;TCK-058;06/05/2026;Téléphone;3;43;Satisfait;Validée
+ENQ-059;TCK-059;11/05/2026;Téléphone;3;89;Satisfait;Validée
+ENQ-060;TCK-060;16/05/2026;Web;3;196;Réponse rapide;Validée
+ENQ-061;TCK-001;21/05/2026;Email;3;143;Réponse rapide;  validée 
+ENQ-062;TCK-002;26/05/2026;Téléphone;2;31;Satisfait;Validée
+ENQ-063;TCK-003;31/05/2026;Web;3;49;Réponse rapide;Validée
+ENQ-064;TCK-004;05/06/2026;Email;1;171;Satisfait;Validée
+ENQ-065;TCK-005;10/06/2026;Téléphone;1;83;Réponse rapide;Validée
+ENQ-066;TCK-006;15/06/2026;Web;1;103;Satisfait;Validée
+ENQ-067;TCK-007;20/06/2026;Web;2;166;Réponse rapide;Validée
+ENQ-068;TCK-008;06/01/2026;Téléphone;5;74;À améliorer;Validée
+ENQ-069;TCK-009;11/01/2026;Email;4;37;Réponse rapide;Validée
+ENQ-070;TCK-010;16/01/2026;Téléphone;4;53;À améliorer;Validée
+ENQ-071;TCK-011;21/01/2026;Email;5;73;Réponse rapide;Validée
+ENQ-072; tck-012 ;26/01/2026;Téléphone;5;194;Satisfait;Validée
+ENQ-073;TCK-013;31/01/2026;Email;4;98;Satisfait;Validée
+ENQ-074;TCK-014;05/02/2026;Web;2;128;Satisfait;Validée
+ENQ-075;TCK-015;10/02/2026;Email;4;68;Satisfait;Validée
+ENQ-076;TCK-016;15/02/2026;Email;2;113;Satisfait;Validée
+ENQ-077;TCK-017;20/02/2026;Web;5;49;À améliorer;Validée
+ENQ-078;TCK-018;25/02/2026;Téléphone;4;78;À améliorer;Validée
+ENQ-079;TCK-019;02/03/2026;Email;5;103;Satisfait;Validée
+ENQ-080;TCK-020;07/03/2026;Email;5;141;Satisfait;Validée
+ENQ-081;TCK-021;12/03/2026;Web;4;36;À améliorer;Validée
+ENQ-082;TCK-022;17/03/2026;Web;5;105;Réponse rapide;Validée
+ENQ-083;TCK-023;22/03/2026;Téléphone;4;186;Réponse rapide;Validée
+ENQ-084;TCK-024;27/03/2026;Web;3;207;À améliorer;Validée
+ENQ-085;TCK-025;01/04/2026;Email;1;235;À améliorer;Validée
+ENQ-086;TCK-026;06/04/2026;Email;2;217;Satisfait;Validée
+ENQ-087;TCK-027;11/04/2026;Email;5;109;Réponse rapide;Validée
+ENQ-088;TCK-028;16/04/2026;Web;3;32;Réponse rapide;Validée
+ENQ-089;TCK-029;21/04/2026;Email;3;50;À améliorer;Validée
+ENQ-090;TCK-030;26/04/2026;Téléphone;3;139;À améliorer;Validée
+ENQ-091;TCK-031;01/05/2026;Web;2;228;Satisfait;Validée
+ENQ-092;TCK-032;06/05/2026;Téléphone;3;169;Satisfait;Validée
+ENQ-093;TCK-033;11/05/2026;Téléphone;5;128;Réponse rapide;Validée
+ENQ-094;TCK-034;16/05/2026;Téléphone;4;203;À améliorer;Validée
+ENQ-095;TCK-035;21/05/2026;Téléphone;4;197;Satisfait;Validée
+ENQ-096;TCK-036;26/05/2026;Téléphone;4;59;À améliorer;Validée
+ENQ-097;TCK-037;31/05/2026;Web;5;74;Satisfait;Validée
+ENQ-098;TCK-038;05/06/2026;Téléphone;4;228;Réponse rapide;Validée
+ENQ-099;TCK-039;10/06/2026;Téléphone;2;32;Satisfait;Validée
+ENQ-100;TCK-040;15/06/2026;Téléphone;1;178;Satisfait;Validée
