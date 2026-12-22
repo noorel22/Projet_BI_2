@@ -77,9 +77,7 @@ SELECT * FROM dbo.ods_Rejet;
 SELECT * FROM etl.Correction_Log;
 ```
 
-### 6.4 Contrôler l'entrepôt
 
-Dans SSMS, exécuter le script 'scripts/verification_DW.sql'. Les contrôles doivent confirmer que les dimensions et les faits sont correctement chargés.
 
 ## 7. Cube SSAS
 
