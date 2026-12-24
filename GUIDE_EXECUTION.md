@@ -52,7 +52,7 @@ Exécuter le script de création du DW : scripts/implementer_DW.sql.
 
 ### 6.2 Adapter les gestionnaires de connexion
 
-Les packages sont configurés avec une instance nommée **`localhost`**. Si votre instance SQL Server porte un autre nom (par exemple `NOMPC\SQLEXPRESS`), il faut modifier les paramètres :
+Les packages sont configurés avec une instance nommée **`localhost`**. Si votre instance SQL Server porte un autre nom, il faut modifier les paramètres :
 
 1. Dans l'**Explorateur de solutions**, ouvrir un package.
 2. En bas de la fenêtre, onglet **Gestionnaires de connexions**.
