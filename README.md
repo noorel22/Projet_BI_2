@@ -21,5 +21,6 @@ Ce dépôt contient les différents éléments du projet BI, organisés comme su
 - **scripts/** : regroupe les scripts SQL utilisés pour créer et alimenter les bases de données OLTP, ODS et Data Warehouse.
 - **Bilan_tracabilite.pdf** : présente le bilan de traçabilité des données et des traitements réalisés.
 - **Dashboard.pbix** : contient le tableau de bord interactif réalisé avec Power BI.
+- - **Rapport_projet.pdf** : présente la démarche suivie selon l'approche ascendante (bottom-up) de Kimball et ses différentes étapes, jusqu'à la réalisation du cube et l'interprétation du tableau de bord.
 - **GUIDE_EXECUTION.md** : décrit les étapes nécessaires à l'exécution du projet.
 - **enquetes_satisfaction_externes.csv** : contient les données sources des enquêtes de satisfaction.
