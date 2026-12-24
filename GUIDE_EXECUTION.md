@@ -9,8 +9,10 @@
   - **SQL Server Integration Services Projects** (pour les packages SSIS)
   - **Microsoft Analysis Services Projects** (pour le cube SSAS)
 - Une instance SQL Server Analysis Services (mode multidimensionnel) pour le cube
+- Power BI Desktop (pour le tableau de bord)
 - Git
-> **Astuce (avant de commencer)** : actuellement, nos gestionnaires de connexion pointent vers `localhost`,l'instance SQL Server **par défaut** (`MSSQLSERVER`). Utilisez-la pour ne pas avoir à les modifier. Sinon, gardez votre instance et suivez l'étape 6.2.
+
+> **Astuce (avant de commencer)** : actuellement, nos gestionnaires de connexion pointent vers `localhost`, l'instance SQL Server **par défaut** (`MSSQLSERVER`). Utilisez-la pour ne pas avoir à les modifier. Sinon, gardez votre instance et suivez l'étape 6.2.
 
 ## 1. Récupérer le projet
 
@@ -18,14 +20,11 @@
 git clone https://github.com/noorel22/Projet_BI_2.git
 ```
 
-
 ## 2. Créer et alimenter la base OLTP (SSMS)
 
 1. Ouvrir SSMS et se connecter à l'instance SQL Server.
 2. Ouvrir puis exécuter le script de création et d'alimentation de l'OLTP : 'scripts/implement_alimente_OLTP.sql'
 3. **Vérification** : tous les contrôles de cohérence en fin de script doivent passer.
-
-```
 
 ## 3. Créer l'ODS (SSMS)
 
@@ -38,7 +37,6 @@ Pour conserver les journaux d'exécution de l'ETL, exécuter dans cet ordre :
 
 1. le script de création des tables de logs : scripts/etl_log_setup.sql
 2. le script de la procédure de log : scripts/etl_log_procedure.sql
-
 
 ## 5. Créer l'entrepôt de données (SSMS)
 
@@ -59,25 +57,22 @@ Les packages sont configurés avec une instance nommée **`localhost`**. Si votr
 1. Dans l'**Explorateur de solutions**, ouvrir un package.
 2. En bas de la fenêtre, onglet **Gestionnaires de connexions**.
 3. Double-cliquer sur chaque gestionnaire de connexion et remplacer le **nom du serveur** par le nom de votre instance.
-5. Pour le gestionnaire de connexion du **fichier CSV** appelé 'CM_Enquetes' (ce n'est pas un gestionnaire global , sonc il faut d'abord cliquer sur le package chargement_csv, pour le retouver): indiquer le chemin du fichier des enquêtes de satisfaction sur votre machine : `[chemin_du_dépot_global/enquetes_satisfaction_externes.csv]`.
+4. Pour le gestionnaire de connexion du **fichier CSV** appelé 'CM_Enquetes' (ce n'est pas un gestionnaire global, donc il faut d'abord cliquer sur le package chargement_csv, pour le retrouver) : indiquer le chemin du fichier des enquêtes de satisfaction sur votre machine : `[chemin_du_dépot_global/enquetes_satisfaction_externes.csv]`.
 
 ### 6.3 Exécuter les packages, dans cet ordre
-
 
 1. **Chargement OLTP** : OLTP vers ODS
 2. **Chargement CSV** : fichier des enquêtes de satisfaction vers ODS
 3. **Chargement DW** : ODS vers entrepôt de données (dimensions puis tables de faits)
 
-**Vérification après chaque package** : comparer le nombre de lignes de la table source et de la table cible ou vérifier les tables de tracabilité "Run_log" et "Step_log".
+**Vérification après chaque package** : comparer le nombre de lignes de la table source et de la table cible ou vérifier les tables de traçabilité "Run_Log" et "Step_Log".
 
 ```sql
-SELECT * FROM etl.Run_Log ;
-SELECT * FROM etl.Step_Log ;
+SELECT * FROM etl.Run_Log;
+SELECT * FROM etl.Step_Log;
 SELECT * FROM dbo.ods_Rejet;
 SELECT * FROM etl.Correction_Log;
 ```
-
-
 
 ## 7. Cube SSAS
 
@@ -88,15 +83,15 @@ SELECT * FROM etl.Correction_Log;
 
 ### 7.2 Ouvrir le projet (Visual Studio)
 
-1. Ouvrir Visual Studio, 
+1. Ouvrir Visual Studio.
 2. Menu **Fichier > Ouvrir > Projet/Solution**.
 3. Aller dans le dossier `cube/` du dépôt cloné et sélectionner le fichier `Incidents_Cube.slnx`.
 
 ### 7.3 Configurer la source de données
 
 1. Dans l'**Explorateur de solutions**, ouvrir *Sources de données* et double-cliquer sur `Incidents_DW.ds`.
-2. Onglet **Général** : cliquer sur **Modifier** et indiquer le nom de votre instance **SQL Server (ou vous avez chargé le DWh)**.
-3. Onglet **Informations d'emprunt d'identité** : 
+2. Onglet **Général** : cliquer sur **Modifier** et indiquer le nom de votre instance **SQL Server (où vous avez chargé le DWh)**.
+3. Onglet **Informations d'emprunt d'identité** :
    - Choisir **Utiliser un nom d'utilisateur et un mot de passe Windows spécifiques**.
    - Saisir votre compte sous la forme `NOMPC\utilisateur` et son mot de passe Windows.
    - Ce compte doit avoir le droit de lecture sur l'entrepôt.
@@ -123,14 +118,13 @@ Double-cliquer sur `Cube_Incidents.cube` et parcourir les onglets : vous devez y
 
 ## 8. Tableau de bord
 
-1. Ouvrir le fichier `dashboard` qui se trouve dans le dépôt.
+1. Ouvrir le fichier `Dashboard.pbix` qui se trouve dans le dépôt.
 2. Un message indique que le serveur Analysis Services est introuvable ou incorrect : cliquer sur **Modifier**.
 3. Saisir le nom de l'instance **Analysis Services** où le cube a été déployé.
 4. Choisir la base `Incidents_Cube` et cliquer sur **OK**.
 5. Le tableau de bord s'affiche avec ses **3 pages** ; vous pouvez appliquer les filtres et explorer les données.
 
-
-## 8. Problèmes fréquents
+## 9. Problèmes fréquents
 
 | Symptôme | Cause probable | Solution |
 |---|---|---|
